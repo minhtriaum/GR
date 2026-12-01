@@ -1,0 +1,19 @@
+{
+ "app": "gospel-reading-config",
+ "rev": "2612012359",
+ "start": "2026-11-10",
+ "from": 0,
+ "to": 7,
+ "parts": {},
+ "customs": [],
+ "cidn": 1,
+ "opt": {
+  "auto": true,
+  "hide": true,
+  "days": 3
+ },
+ "link": "jw",
+ "openMode": "once",
+ "ucode": "10583e91bfaa75d92b425158fabe146a:2ba9e6edb61ee0cfbdea4877bca10b1110b5aff8d4a6f2fb464740cc3fe4d691",
+ "acode": "ca77ed4e24b232564ecdae54fe625d2f:acb62fc0bd2c66ae80d1cae8ff2bc0954ec7ce32ded29b7d795ca1b25f34c443"
+}
