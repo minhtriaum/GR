@@ -1,5 +1,5 @@
 /* Gospel Reading — 서비스 워커 */
-var CACHE = 'gospel-reading-v1.87';
+var CACHE = 'gospel-reading-v1.88';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {
@@ -51,4 +51,3 @@ self.addEventListener('fetch', function (e) {
   }
   e.respondWith(caches.match(req).then(function (r) { return r || fetch(req); }));
 });
-
