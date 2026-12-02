@@ -1,6 +1,6 @@
 {
  "app": "gospel-reading-config",
- "rev": "2612022052",
+ "rev": "2612022115",
  "start": "2026-11-01",
  "from": 5,
  "to": 7,
@@ -75,7 +75,7 @@
  "opt": {
   "auto": true,
   "hide": true,
-  "days": 3,
+  "days": 2,
   "ahead": true,
   "aheadDays": 7
  },
